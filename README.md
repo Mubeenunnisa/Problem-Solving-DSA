@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Math
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Bit Manipulation
@@ -33,4 +35,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+## Minimax
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+## Game Theory
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
