@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Bit Manipulation
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Dynamic Programming
 |  |
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -63,15 +67,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 ## Nim Game
 |  |
 | ------- |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 ## Sprague–Grundy Theorem
 |  |
 | ------- |
@@ -95,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Greedy
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 <!---LeetCode Topics End-->
