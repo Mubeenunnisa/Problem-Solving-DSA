@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
+| [1563-stone-game-v](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1563-stone-game-v) |
 | [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [1563-stone-game-v](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1563-stone-game-v) |
 | [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3536-maximum-product-of-two-digits) |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [1563-stone-game-v](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1563-stone-game-v) |
 ## Minimax
 |  |
 | ------- |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1510-stone-game-iv) |
+| [1563-stone-game-v](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1563-stone-game-v) |
 | [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
 ## Zero-Sum Game
 |  |
