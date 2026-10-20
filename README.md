@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2029-stone-game-ix) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Mubeenunnisa/Problem-Solving-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Combinatorics
 |  |
